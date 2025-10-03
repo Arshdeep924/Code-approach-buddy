@@ -1,0 +1,27 @@
+/node_modules
+Yes
+/node_modules
+/dist
+/build
+/out
+
+# Environment variables
+
+# IMPORTANT: This prevents your API key from being accidentally uploaded
+
+.env
+.env.local
+.env.*.local
+
+# Logs
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# OS and Editor Files
+
+.DS_Store
+Thumbs.db
+.vscode
